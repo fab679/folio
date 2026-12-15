@@ -5073,6 +5073,8 @@ private slots:
         QCOMPARE(fileIconFor("main.rs", "text/x-rust", "text"), QString("folio-ctp-rust"));
         QCOMPARE(fileIconFor("AGENTS.md", "text/markdown", "text"), QString("folio-ctp-markdown"));
         QCOMPARE(fileIconFor("settings.yaml", "application/yaml", "text"), QString("folio-ctp-yaml"));
+        QCOMPARE(fileIconFor("hello.plain", "text/plain", "text"), QString("folio-plain"));
+        QCOMPARE(fileIconFor("HELLO.PLAIN", "text/plain", "text"), QString("folio-plain"));
         // Categories keep Folio's own line icons, and previews keep their page.
         QCOMPARE(fileIconFor("archive.zip", "application/zip", "archive"), QString("folio-archive"));
         QCOMPARE(fileIconFor("photo.png", "image/png", "image"), QString("folio-image"));

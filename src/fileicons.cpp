@@ -27,6 +27,9 @@ QString extensionOf(const QString &lowerName) {
 // Categories Strata keeps outside Catppuccin because the upstream files render
 // badly or use colors outside its palette. These are Folio's own line icons.
 QString categoryIcon(const QString &ext, const QString &mime, const QString &kind) {
+    // Plain, the user's programming language, uses its project logo.
+    if (ext == QLatin1String("plain"))
+        return QStringLiteral("folio-plain");
     if (isOneOf(ext, {"png", "jpg", "jpeg", "gif", "webp", "svg", "bmp", "avif", "heic", "heif",
                       "jxl", "tif", "tiff", "3fr", "arw", "cr2", "cr3", "dcr", "dng", "erf", "kdc",
                       "mef", "mos", "mrw", "nef", "nrw", "orf", "pef", "raf", "raw", "rw2", "rwl",
