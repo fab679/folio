@@ -103,6 +103,9 @@ QImage transparentImage(const QSize &size) {
 
 QString fileIconFor(const QString &fileName, const QString &mime, const QString &kind) {
     const QString lower = fileName.toLower();
+    // The compiled Plain compiler/driver, alongside .plain source files.
+    if (lower == QLatin1String("plain"))
+        return QStringLiteral("folio-plain");
     if (const QString icon = fileIconForGeneratedName(lower); !icon.isEmpty())
         return icon;
     if (const QString icon = fileIconForGeneratedExtension(lower); !icon.isEmpty())
